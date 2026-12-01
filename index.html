@@ -4,15 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Half Life</title>
+    <link rel="stylesheet" href="style.css">
   </head>
 
   <body>
     <header>
       <h1>Half Life</h1>
-      <p>
-        How long does the average meme's main peak popularity last?How long does
-        the average meme's main peak popularity last?
-      </p>
+      <p>How long does the average meme's main peak popularity last?</p>
     </header>
 
     <nav>
@@ -32,10 +30,18 @@
 
       <section id="chart">
         <h2>Chart</h2>
+        <div class="chart-box">
+          <canvas id="barChart"></canvas>
+        </div>
+        <p>Click a bar to see details.</p>
       </section>
 
       <section id="explore">
         <h2>Explore</h2>
+        <div class="chart-box">
+          <canvas id="lineChart"></canvas>
+        </div>
+        <div id="facts"></div>
       </section>
 
       <section id="research">
@@ -62,5 +68,7 @@
         Fall 2026
       </p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
