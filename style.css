@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.5;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+a {
+  color: #0055aa;
+  overflow-wrap: break-word;
+}
+
+.chart-box {
+  position: relative;
+  height: 320px;
+  margin: 16px 0;
+}
+
+.theory-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+details {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+blockquote {
+  margin: 12px 0 0 16px;
+  padding-left: 12px;
+  border-left: 3px solid #ccc;
+}
+
+cite {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+}

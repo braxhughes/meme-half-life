@@ -14,6 +14,7 @@ const barChart = new Chart(barCanvas, {
     ]
   },
   options: {
+    maintainAspectRatio: false,
     onClick: function (event, elements) {
       if (elements.length > 0) {
         showMeme(elements[0].index);
@@ -164,6 +165,7 @@ const lineChart = new Chart(lineCanvas, {
     ]
   },
   options: {
+    maintainAspectRatio: false,
     scales: {
       y: {
         beginAtZero: true
