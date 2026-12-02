@@ -26,8 +26,8 @@
     <main>
       <section id="intro">
         <h2>Intro</h2>
-        <p>I, like many of us, am shown memes daily on social media, the news, and everywhere else. The issue with memes now is that it is often hard to stay up to date with the latest trending meme. On this site, I measure a meme's "half-life" (how many days it takes its Google search interest to fall below 50 on a 0-100 scale and stay there) to see how long memes last and whether they are cycling through the public eye faster than before.</p>
-        <p>My site covers 10 memes ranging from 2013 all the way to 2026. Using a bar chart and daily line graphs, I visualized the data to make the pattern easier to see. Click any bar on the main chart, or use the dropdown below it, to check out that meme's daily curve and details.</p>
+        <p>Memes are everywhere, and because of that they get hard to keep up with. Half-life = days until Google search interest dropped below 50 and stays there for 7 days in a row. My question is "Are memes dying faster than before?"</p>
+        <p>Use the bar chart and line graph below to see data on 10 memes from 2013-2026.</p>
       </section>
 
       <section id="chart">
@@ -61,8 +61,8 @@
 
       <section id="research">
         <h2>Research</h2>
-        <p><a href="https://doi.org/10.1038/s41467-019-09311-w" target="_blank" rel="noopener">Lorenz-Spreen et al. (2019)</a> studied how fast collective attention moves across cultural topics and found the average time a hashtag stayed in Twitter's global top 50 fell from 17.5 hours in 2013 to 11.9 hours in 2016, just three years later. They measure this by hours in a top-50 list, while I measure my data by days to drop below half of peak popularity. It is the same idea, just a different measure, so the raw numbers cannot be compared directly.</p>
-        <p><a href="https://doi.org/10.1145/3596213" target="_blank" rel="noopener">Ford et al. (2023)</a> tracked 352 memes over 10 years and found that overall meme lifespans got shorter, though the shape of the popularity peak did not speed up. They also found that memes that become everyday slang lasted the longest. My own 10-meme chart lines up with that: OK Boomer turned into everyday slang and held on the longest at 18 days, while the newest memes like Hawk Tuah (6 days) and Nihilist Penguin (2 days) faded fast.</p>
+        <p><a href="https://doi.org/10.1038/s41467-019-09311-w" target="_blank" rel="noopener">Lorenz-Spreen et al. (2019)</a> studied how fast a group's collective attention moves. This study gave insights into things like the avg time a hashtag stayed in Twitter's top-50 dropping 32% from 2013-2016. This study is where I gained the inspiration for my system of measure, Lorenz-Spreen counts hours in a top-50 list. I took this same system and reworked it to better answer the question I am tackling by counting days and using Google Trends 0-100 trend score.</p>
+        <p><a href="https://doi.org/10.1145/3596213" target="_blank" rel="noopener">Ford et al. (2023)</a> researched 350+ memes for over ten years. The main insights they saw were that the average lifespans got shorter but the shape of the peak didn't speed up. They also noted that memes that become slang lasted much longer than those who didn't share the same easily usable attributes. In my own data, memes like "OK Boomer" typically lasted weeks whereas something like the "Hawk Tuah" meme barely sat at its peak for a week.</p>
       </section>
 
       <section id="theory">
@@ -70,17 +70,17 @@
         <div class="theory-cards">
           <details>
             <summary>Marshall McLuhan</summary>
-            <p>One of McLuhan's most famous lines is "the medium is the message," which means the platform or medium itself changes the speed and pattern of culture, not just the joke inside of it. The data shows that over time meme lifespans have dropped: challenges from a decade ago like the Mannequin Challenge stayed popular for nearly two weeks, while newer memes on fast short-form feeds cannot even hold onto peak interest for half that time.</p>
+            <p>McLuhan's theory "The medium is the message" means the medium changes the speed and adoption by a cultural population. A meme like the Mannequin Challenge which was mostly shown on more long-form feeds like in the news or on YouTube etc. lasted almost 2 weeks, whereas newer memes on short-form feeds do not last as long as those whose medium was a long-form feed.</p>
             <blockquote>For the "message" of any medium or technology is the change of scale or pace or pattern that it introduces into human affairs.<cite>Marshall McLuhan, Understanding Media: The Extensions of Man (1964), Ch. 1, p. 8</cite></blockquote>
           </details>
           <details>
             <summary>Lev Manovich</summary>
-            <p>Lev Manovich's principles of numerical representation and variability explain how digital media is made of numbers and can exist in endless remixed versions. Because memes exist online as digital data, we can track and count their daily rise and drop using Google Trends' 0-100 scale. Easily remixable formats like Woman Yelling at Cat (15 days) also lasted much longer than one-off clips that did not have the same remixable attributes, like Yanny or Laurel (2 days).</p>
+            <p>Manovich's theory on numerical representation and variability is very insightful as it shows the viewer that these memes can be represented as digital numbers and therefore tracked by analyst platforms like Google Trends.</p>
             <blockquote>Not every new media object obeys these principles. They should be considered not as absolute laws, but rather as general tendencies of a culture undergoing computerization.<cite>Lev Manovich, quoted in DTC 101 OER, Chapter 2: Digital Media</cite></blockquote>
           </details>
           <details>
             <summary>Walter Benjamin</summary>
-            <p>Benjamin argued that mechanical copying weakens an original work's "aura," though on social media mass sharing can also create a new kind of networked aura. Memes get the majority of their spikes and popularity from instant digital copying, which can make attention on a topic explode overnight and then burn out very quickly, like Bernie mittens and Yanny or Laurel dropping in just 2 days.</p>
+            <p>Benjamin's theory that mechanical copying weakens the original's "aura" but mass sharing can make new "networked aura" directly fits into the pattern we have seen with social media becoming short-form, media remixes of originals becoming more common and trending and then quickly burning out.</p>
             <blockquote>A viral image, a famous post, a livestream, or a widely shared remix can gain a kind of networked aura through repetition, recognition, and social attention.<cite>DTC 101 OER, Chapter 2: Digital Media, section 2.1 (on Walter Benjamin)</cite></blockquote>
           </details>
         </div>
@@ -88,13 +88,12 @@
 
       <section id="methods">
         <h2>Methods</h2>
-        <p>All of the data on this site comes from Google Trends, pulled on November 30, 2026 using the exact same settings for every meme: Worldwide, Web Search, All categories, and exact lowercase search terms instead of Topics. Each meme uses daily data across a 6-month window starting about a month before it went viral. Google Trends scores each day on a 0-100 scale relative to that single search's busiest day (100 is the peak), and any value listed as &lt;1 was counted as 0.</p>
-        <p>To calculate each meme's half-life consistently, I chose the R3 rule before looking at any of the numbers: the half-life ends on the first day of the first 7-day stretch in a row where search interest stays below 50 after the peak. That way, one random slow day does not end a meme's run early. I also swapped out Storm Area 51 for Woman Yelling at Cat because Storm Area 51's peak was just the one-day raid news event rather than the meme itself.</p>
+        <p>Using Google Trends I pulled final website data on November 30th, 2026. Same settings for every meme: Worldwide, Web search, All categories, exact lowercase search terms. I pulled the daily data from a 6-month window starting at about a month before each meme went viral. Google Trends 0-100 scale is relative to that term's busiest search day. Values shown as "&lt;1" were counted as 0.</p>
+        <p>Half-life is measured by when a meme drops below 50 for 7 days in a row, it is then considered to have reached its half-life with this system.</p>
         <ul>
-          <li>Small sample size: 10 hand-picked memes show a pattern, not final proof for every meme online.</li>
-          <li>One pull per meme: Google Trends uses sampling and adds a bit of noise, and I only downloaded each search once.</li>
-          <li>Relative scale and search limits: 0-100 only compares a meme to its own peak, and Google searches do not catch everything happening on TikTok, in-app search, or chatbots.</li>
-          <li>Outside factors on specific memes: Bernie mittens was tied to inauguration day, Grimace Shake was also a limited-time McDonald's product, and Nihilist Penguin had low search volume and other search wordings.</li>
+          <li>These were 10 handpicked memes so this data does correctly show patterns but it is not definitive proof.</li>
+          <li>0-100 only compares a meme to its own relative peak and misses 3rd party in app searches like TikTok.</li>
+          <li>If a meme did somehow rise to above 50 after 7 days of losing all popularity this system would not immediately catch that it's above its half-life as it's designed to automatically mark variables at half-life once they are below 50 for 7 days with no semantics around the rule for revived memes.</li>
         </ul>
       </section>
 
